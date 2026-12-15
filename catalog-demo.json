@@ -12,5 +12,12 @@
     "version": "3.0.77",
     "downloadUrl": "https://raw.githubusercontent.com/fierabraz/tvbox-store/main/apps/zapptv/ZAPPTV.apk",
     "notes": ""
+  },
+  {
+    "name": "OTT TV",
+    "packageName": "appnovatica.tv",
+    "version": "1.6",
+    "downloadUrl": "https://raw.githubusercontent.com/fierabraz/tvbox-store/main/apps/otttv/OTTTV.apk",
+    "notes": ""
   }
 ]
